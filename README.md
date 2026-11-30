@@ -8,8 +8,9 @@ is not public.
 |---|---|---|
 | [Central de Operaciones](central/README.md) | Personal control center: expenses, my PC, home assistant | `Central de Operaciones X.Y.Z` |
 | [Freno](freno/README.md) | Adds a short pause before opening distracting apps | `Freno N` |
+| [Monitor PC](pcmonitor/README.md) (Windows) | Shows the PC's CPU, GPU, RAM and FPS on the phone | `Monitor PC X.Y.Z` |
 
-The apps are in Spanish.
+The apps are in Spanish. Monitor PC is a Windows program (a zip, not for Obtainium).
 
 ## Install and keep them updated (Obtainium)
 
