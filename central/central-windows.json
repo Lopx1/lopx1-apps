@@ -1,0 +1,7 @@
+{
+    "version":  "0.1.8",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.8/CentralParaWindows-0.1.8.exe",
+    "sha256":  "006988a9f7f589cc785934c6875d37507e8c1d50d3cd0e80e18b6280fa034747",
+    "notas":  "Seguridad: el Monitor PC pide una clave propia, firewall solo para la red de casa y Tailscale, los programas recibidos del celu no se abren con un clic. Tarjeta Placa y Ver la PC con RustDesk.",
+    "publicado":  "2026-12-04T06:08:03Z"
+}
