@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.9",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.9/CentralParaWindows-0.1.9.exe",
-    "sha256":  "f1f1b984805e8d89f95e279664d2bc51bbc243958c474827dc78e661b63645b3",
-    "notas":  "Gráficas a todo el ancho; FPS del juego aunque no esté al frente y FPS reales cuando hay generación de cuadros; parlante más fuerte.",
-    "publicado":  "2026-12-04T15:41:40Z"
+    "version":  "0.1.10",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.10/CentralParaWindows-0.1.10.exe",
+    "sha256":  "f57ac057fd8ea82af471cc64240052f00ef08052dfdbdb07ef18244500c3aeaa",
+    "notas":  "Aviso cuando cargás un gasto parecido a otro del mismo mes. Los ventiladores CPU FAN y System 2 se ven siempre.",
+    "publicado":  "2026-12-05T04:38:24Z"
 }
