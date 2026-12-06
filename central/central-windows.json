@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.10",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.10/CentralParaWindows-0.1.10.exe",
-    "sha256":  "f57ac057fd8ea82af471cc64240052f00ef08052dfdbdb07ef18244500c3aeaa",
-    "notas":  "Aviso cuando cargás un gasto parecido a otro del mismo mes. Los ventiladores CPU FAN y System 2 se ven siempre.",
-    "publicado":  "2026-12-05T04:38:24Z"
+    "version":  "0.1.11",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.11/CentralParaWindows-0.1.11.exe",
+    "sha256":  "2fb949fc910c65c53719dda510abd2284525ec7adb4336989fe4ab108518246c",
+    "notas":  "Aviso de Tailscale en el celu, FPS cuatro veces por segundo, Central se pausa si un juego a pantalla completa la tapa, parlante con menos retraso, atajo VS Code.",
+    "publicado":  "2026-12-06T19:47:00Z"
 }
