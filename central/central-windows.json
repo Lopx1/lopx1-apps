@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.11",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.11/CentralParaWindows-0.1.11.exe",
-    "sha256":  "2fb949fc910c65c53719dda510abd2284525ec7adb4336989fe4ab108518246c",
-    "notas":  "Aviso de Tailscale en el celu, FPS cuatro veces por segundo, Central se pausa si un juego a pantalla completa la tapa, parlante con menos retraso, atajo VS Code.",
-    "publicado":  "2026-12-06T19:47:00Z"
+    "version":  "0.1.12",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.12/CentralParaWindows-0.1.12.exe",
+    "sha256":  "b2fbc87c325b95504c724eb57c6a8c5998e1a0d755790b8539d36db3eff3a6cd",
+    "notas":  "Seccion Casa: enchufes y luces Tapo con los watts en vivo y boton para prender y apagar (Ctrl+6).",
+    "publicado":  "2026-12-06T20:47:52Z"
 }
