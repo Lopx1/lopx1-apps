@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.12",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.12/CentralParaWindows-0.1.12.exe",
-    "sha256":  "b2fbc87c325b95504c724eb57c6a8c5998e1a0d755790b8539d36db3eff3a6cd",
-    "notas":  "Seccion Casa: enchufes y luces Tapo con los watts en vivo y boton para prender y apagar (Ctrl+6).",
-    "publicado":  "2026-12-06T20:47:52Z"
+    "version":  "0.1.13",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.13/CentralParaWindows-0.1.13.exe",
+    "sha256":  "dc0c8d19ffcf288b0be28f834faffc0740a3adee95c24857df366e7189b69d88",
+    "notas":  "Inicio nuevo, Casa con colores, brillo y efectos de las luces, sección Laptop y Monitor PC que maneja la laptop.",
+    "publicado":  "2026-12-07T01:06:03Z"
 }
