@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.17",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.17/CentralParaWindows-0.1.17.exe",
-    "sha256":  "fdf3d45e7c2f02c6a44584398a0ef25af993f9f1e9d68df96ba177c7523ac28b",
-    "notas":  "Escenas en Casa: guardá cómo está todo y aplicalo de un toque. Gráficas que se deslizan también en el celu y números sin animación. Escala estable en red y FPS. En Windows, foco de teclado visible.",
-    "publicado":  "2026-12-07T06:29:18Z"
+    "version":  "0.1.18",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.18/CentralParaWindows-0.1.18.exe",
+    "sha256":  "a90dc60edd3a8d62a9d9d18b623e07c1d2e70dd7c91233e43a7050506f415080",
+    "notas":  "Botón para poner los ventiladores al máximo por 30 s. Laptop: ver y manejar la pantalla dentro de Central (Windows) e instalar desde imágenes ISO.",
+    "publicado":  "2026-12-07T15:49:16Z"
 }
