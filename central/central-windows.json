@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.15",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.15/CentralParaWindows-0.1.15.exe",
-    "sha256":  "b33e7d8656890b39a390d4a85e4675d0abfaf6c9f3eaf661d56201736ae3834f",
-    "notas":  "Inicio más limpio y pulido. Nueva sección Otros con Casa y Laptop. Informe de consumo de luz con tarifa triple horario. Gastos: tocar un rubro muestra sus gastos. Che Pibe abre en Notas.",
-    "publicado":  "2026-12-07T03:40:30Z"
+    "version":  "0.1.16",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.16/CentralParaWindows-0.1.16.exe",
+    "sha256":  "98f44f8057b8756fad21bfe3ac107a3a85d66bf4e32c30df6fb241cd2d25daf2",
+    "notas":  "Gastos: al editar un gasto desde la lista de un rubro, al guardar o volver se regresa a esa lista.",
+    "publicado":  "2026-12-07T05:39:37Z"
 }
