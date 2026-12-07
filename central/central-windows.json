@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.16",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.16/CentralParaWindows-0.1.16.exe",
-    "sha256":  "98f44f8057b8756fad21bfe3ac107a3a85d66bf4e32c30df6fb241cd2d25daf2",
-    "notas":  "Gastos: al editar un gasto desde la lista de un rubro, al guardar o volver se regresa a esa lista.",
-    "publicado":  "2026-12-07T05:39:37Z"
+    "version":  "0.1.17",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.17/CentralParaWindows-0.1.17.exe",
+    "sha256":  "fdf3d45e7c2f02c6a44584398a0ef25af993f9f1e9d68df96ba177c7523ac28b",
+    "notas":  "Escenas en Casa: guardá cómo está todo y aplicalo de un toque. Gráficas que se deslizan también en el celu y números sin animación. Escala estable en red y FPS. En Windows, foco de teclado visible.",
+    "publicado":  "2026-12-07T06:29:18Z"
 }
