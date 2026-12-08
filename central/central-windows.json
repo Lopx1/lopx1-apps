@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.22",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.22/CentralParaWindows-0.1.22.exe",
-    "sha256":  "b6aadbc95ccb9d6d07a73d6dcd6701835db4a5246534dcfc47e475c63ec5f5c6",
-    "notas":  "Widget Dictar arreglado, sonido de los celus más estable en Windows, Ver la cámara como opción propia en Laptop y ventiladores que no quedan trabados al 100 % al actualizar.",
-    "publicado":  "2026-12-08T13:16:17Z"
+    "version":  "0.1.23",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.23/CentralParaWindows-0.1.23.exe",
+    "sha256":  "5da4165a6633ea19e5797fb759060b22429861cdf6a9be45b9dc80de409746b8",
+    "notas":  "Ver la cámara de la laptop también desde el celu (Otros, Laptop, Ver la cámara).",
+    "publicado":  "2026-12-08T13:40:43Z"
 }
