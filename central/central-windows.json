@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.19",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.19/CentralParaWindows-0.1.19.exe",
-    "sha256":  "dab79669cc8b790fb5d91dafbe0ef0233211b593b685fda5a14075022c394794",
-    "notas":  "Consumo total estimado de la PC al lado de su nombre. Imágenes ISO de la laptop: se montan directo desde la PC, sin copiarlas, con botón Cancelar. Página del Monitor PC con el estilo de Central.",
-    "publicado":  "2026-12-07T18:33:04Z"
+    "version":  "0.1.20",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.20/CentralParaWindows-0.1.20.exe",
+    "sha256":  "e05654f0bdc57aaacc96d2f086de390f6f63132f29a098c05611a3c1aec3b8ae",
+    "notas":  "Ventiladores al máximo con tiempo a elegir (30 s a 20 min) y botón para volver a automático. Vista de la laptop en Windows: puntero, sonido con volumen propio, tope de 18/30/60 cuadros por segundo y teclado que va entero a la laptop (Ctrl+Alt+F12 para soltarlo). Widgets de Android: Escuchar PC y ADB por Wi-Fi. Ecualizador del parlante (mantener apretado Escuchar la PC).",
+    "publicado":  "2026-12-08T02:15:00Z"
 }
