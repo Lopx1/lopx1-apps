@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.24",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.24/CentralParaWindows-0.1.24.exe",
-    "sha256":  "6ef90e590d96d5e30e8d4824ee96b7be71caed4dd3fa6bc027badb40b09b85cf",
-    "notas":  "Widgets en vivo: Casa con el consumo en W y PC mini (CPU, GPU, sistema y discos). Solo se actualizan con la pantalla prendida. Abrí Central una vez después de instalar.",
-    "publicado":  "2026-12-08T15:45:58Z"
+    "version":  "0.1.25",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.25/CentralParaWindows-0.1.25.exe",
+    "sha256":  "d3752bb79281c73790c6386b9ba0a36794c8eeaed236e60464f7f4d23416ea38",
+    "notas":  "Widgets en vivo: siguen actualizándose con Central cerrada y no se apaga Tailscale si hay widgets puestos.",
+    "publicado":  "2026-12-08T18:15:48Z"
 }
