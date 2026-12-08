@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.20",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.20/CentralParaWindows-0.1.20.exe",
-    "sha256":  "e05654f0bdc57aaacc96d2f086de390f6f63132f29a098c05611a3c1aec3b8ae",
-    "notas":  "Ventiladores al máximo con tiempo a elegir (30 s a 20 min) y botón para volver a automático. Vista de la laptop en Windows: puntero, sonido con volumen propio, tope de 18/30/60 cuadros por segundo y teclado que va entero a la laptop (Ctrl+Alt+F12 para soltarlo). Widgets de Android: Escuchar PC y ADB por Wi-Fi. Ecualizador del parlante (mantener apretado Escuchar la PC).",
-    "publicado":  "2026-12-08T02:15:00Z"
+    "version":  "0.1.21",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.21/CentralParaWindows-0.1.21.exe",
+    "sha256":  "3c98aaba6a8a063ddc9a3270fae6924e2f08401c5758121f36d9cdd1e939b742",
+    "notas":  "Cámara de la laptop en Central para Windows (botón Cámara; solo se prende a pedido). Sonido de los celus en su vista de Windows, con volumen propio. Widget Dictar para cargar un gasto o una nota con la voz.",
+    "publicado":  "2026-12-08T02:45:36Z"
 }
