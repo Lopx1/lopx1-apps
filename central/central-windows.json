@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.21",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.21/CentralParaWindows-0.1.21.exe",
-    "sha256":  "3c98aaba6a8a063ddc9a3270fae6924e2f08401c5758121f36d9cdd1e939b742",
-    "notas":  "Cámara de la laptop en Central para Windows (botón Cámara; solo se prende a pedido). Sonido de los celus en su vista de Windows, con volumen propio. Widget Dictar para cargar un gasto o una nota con la voz.",
-    "publicado":  "2026-12-08T02:45:36Z"
+    "version":  "0.1.22",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.22/CentralParaWindows-0.1.22.exe",
+    "sha256":  "b6aadbc95ccb9d6d07a73d6dcd6701835db4a5246534dcfc47e475c63ec5f5c6",
+    "notas":  "Widget Dictar arreglado, sonido de los celus más estable en Windows, Ver la cámara como opción propia en Laptop y ventiladores que no quedan trabados al 100 % al actualizar.",
+    "publicado":  "2026-12-08T13:16:17Z"
 }
