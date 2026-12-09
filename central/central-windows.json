@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.27",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.27/CentralParaWindows-0.1.27.exe",
-    "sha256":  "21a21af1d0e646fc7fd2a5bc08f64833627e393a2a5c56509a71eefcfba55ca8",
-    "notas":  "Rediseño Instrumento: letra IBM Plex, esquinas rectas, gráficas en pantallita, llave para prender y apagar aparatos y rayas que se deslizan. El diseño anterior se puede elegir en Configuración, Apariencia, Clásico. Parlante: vuelve a sonar si el sistema cambia la salida de audio y suena en varios celus a la vez. Widgets con vista previa para más launchers.",
-    "publicado":  "2026-12-09T03:09:42Z"
+    "version":  "0.1.28",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.28/CentralParaWindows-0.1.28.exe",
+    "sha256":  "2b0338feff4c694b2f34d00ecfa5d504196c9e79d7c107e6224ff9e11d6d472f",
+    "notas":  "Vista de celus: en Android 13 o más el celu sigue sonando al verlo; en Android 12 o menos la vista va sin sonido del celu para no cortar Escuchar la PC. Gráficas del celu más livianas, a 30 cuadros por segundo, y se frenan cuando no hay datos. Monitor PC: lecturas de ventiladores imposibles se muestran como sin lectura.",
+    "publicado":  "2026-12-09T04:11:49Z"
 }
