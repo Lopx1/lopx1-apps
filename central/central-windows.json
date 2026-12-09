@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.28",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.28/CentralParaWindows-0.1.28.exe",
-    "sha256":  "2b0338feff4c694b2f34d00ecfa5d504196c9e79d7c107e6224ff9e11d6d472f",
-    "notas":  "Vista de celus: en Android 13 o más el celu sigue sonando al verlo; en Android 12 o menos la vista va sin sonido del celu para no cortar Escuchar la PC. Gráficas del celu más livianas, a 30 cuadros por segundo, y se frenan cuando no hay datos. Monitor PC: lecturas de ventiladores imposibles se muestran como sin lectura.",
-    "publicado":  "2026-12-09T04:11:49Z"
+    "version":  "0.1.29",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.29/CentralParaWindows-0.1.29.exe",
+    "sha256":  "a04f4391b445383b612ab62f334f863482c63de1922c9bc1ae10a42762058184",
+    "notas":  "Fotos en las notas (se ven en todos los aparatos), botón y widget de ADB que prenden y apagan, Casa prende Tailscale sola, animaciones Auto y Liviano, y 15/30/60 cuadros por segundo en la vista de celus.",
+    "publicado":  "2026-12-09T17:39:56Z"
 }
