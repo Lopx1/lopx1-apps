@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.25",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.25/CentralParaWindows-0.1.25.exe",
-    "sha256":  "d3752bb79281c73790c6386b9ba0a36794c8eeaed236e60464f7f4d23416ea38",
-    "notas":  "Widgets en vivo: siguen actualizándose con Central cerrada y no se apaga Tailscale si hay widgets puestos.",
-    "publicado":  "2026-12-08T18:15:48Z"
+    "version":  "0.1.26",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.26/CentralParaWindows-0.1.26.exe",
+    "sha256":  "7389af54b9bef5712c4e5535c9e2536d5dee14ed7ef7c261a841282b02f86035",
+    "notas":  "Base de skins en Configuracion, Apariencia. Colores ordenados en tokens. Mejoras de widgets del celu.",
+    "publicado":  "2026-12-09T02:37:02Z"
 }
