@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.30",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.30/CentralParaWindows-0.1.30.exe",
-    "sha256":  "e19430333d4bd7c9608e6564b01dc2e9c49ac5f60a1ba8ee10e17efd774347bb",
-    "notas":  "Central para Windows 0.1.30.",
-    "publicado":  "2026-12-09T19:34:42Z"
+    "version":  "0.1.31",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.31/CentralParaWindows-0.1.31.exe",
+    "sha256":  "165f6c6b4096f21a93adbbb00b8fd76d6c22cfe010c67cee6afbdb40b3b4e124",
+    "notas":  "Gastos: torta, categorias tocables, comparacion con el mes anterior, tope por rubro, exportar a Excel, foto del ticket o la factura con aviso de vencimiento, gastos del banco con borde para revisar. Notas: buscar, casillas, filtros y recordatorios. Celus: boton Buscar para hacer sonar el celu. Respaldo diario en un solo archivo. Monitor PC: la copia de la sesion ya no se cierra sola si no toma el puerto. Arreglo: Escuchar PC en Android 14/15.",
+    "publicado":  "2026-12-10T19:45:50Z"
 }
