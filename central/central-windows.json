@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.33",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.33/CentralParaWindows-0.1.33.exe",
-    "sha256":  "da6558105dcee8b17cb268a1d76544d1ca1a7dd8e41102cc97305a99b9b9aa7c",
-    "notas":  "Animaciones nuevas, widgets que respetan la pantalla completa de cada monitor y Escuchar PC con fuente y silencio por celu.",
-    "publicado":  "2026-12-12T18:50:33Z"
+    "version":  "0.1.34",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.34/CentralParaWindows-0.1.34.exe",
+    "sha256":  "386ecdbe31fe066d9ac80fbcf01a5cc16a078fae8b49d9ee3f089e29250c4e1c",
+    "notas":  "Control con flechas y OK para la tele, tarjeta de la tele más compacta, volumen de los celus, salvapantallas de la tele, ecualizador por app y diseño a mano en Estado de la PC, Celus e Inicio. Se quitó el skin Administrador.",
+    "publicado":  "2026-12-15T14:23:47Z"
 }
