@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.35",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.35/CentralParaWindows-0.1.35.exe",
-    "sha256":  "50616ebedc2cf6fcdc798a008bbc8ad6e6f15c6e3bf006778dcc8aa52295c71b",
-    "notas":  "Nuevo skin Frutiger Aero: claro, con cielo, vidrio y botones gel. Se elige en Configuración, Apariencia.",
-    "publicado":  "2026-12-15T15:15:52Z"
+    "version":  "0.1.37",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.37/CentralParaWindows-0.1.37.exe",
+    "sha256":  "2a2046b67d7a274d422dd28a7172ec0d6400784dce074a6d09c6dfa1d3e5da23",
+    "notas":  "Se suma otro celu a la pantalla Celus, para verlo y manejarlo. Arreglos: Escuchar PC no se queda mudo al cambiar la salida de audio, y el consumo de la PC vuelve a guardarse.",
+    "publicado":  "2026-12-15T18:45:23Z"
 }
