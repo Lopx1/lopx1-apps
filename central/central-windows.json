@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.37",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.37/CentralParaWindows-0.1.37.exe",
-    "sha256":  "2a2046b67d7a274d422dd28a7172ec0d6400784dce074a6d09c6dfa1d3e5da23",
-    "notas":  "Se suma otro celu a la pantalla Celus, para verlo y manejarlo. Arreglos: Escuchar PC no se queda mudo al cambiar la salida de audio, y el consumo de la PC vuelve a guardarse.",
-    "publicado":  "2026-12-15T18:45:23Z"
+    "version":  "0.1.39",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.39/CentralParaWindows-0.1.39.exe",
+    "sha256":  "9c4401d624204cdc6b9537abf3a0c83c1e8dc3c6477a76eeed51e9752ba74006",
+    "notas":  "Celus: Central reconecta sola los celulares que quedaron sin conexión y avisa en la tarjeta si falta. Casa: control remoto en la PC. Gastos: muestra el último resultado de la clasificación con Gemini.",
+    "publicado":  "2026-12-17T21:47:37Z"
 }
