@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.39",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.39/CentralParaWindows-0.1.39.exe",
-    "sha256":  "9c4401d624204cdc6b9537abf3a0c83c1e8dc3c6477a76eeed51e9752ba74006",
-    "notas":  "Celus: Central reconecta sola los celulares que quedaron sin conexión y avisa en la tarjeta si falta. Casa: control remoto en la PC. Gastos: muestra el último resultado de la clasificación con Gemini.",
-    "publicado":  "2026-12-17T21:47:37Z"
+    "version":  "0.1.40",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.40/CentralParaWindows-0.1.40.exe",
+    "sha256":  "fdbcc8ab8aab62bd512d2833371f534734cefb0c9ff25fa88cd2b1a8b234fa5a",
+    "notas":  "Temperatura del cuarto en Inicio con la grafica de 24 horas, inverter por temperatura, Llegar fresco y avisos para abrir la ventana. La seccion Casa ya no depende de esta PC. Skin Pizarra y carpeta del celu en Inicio.",
+    "publicado":  "2026-12-24T23:05:00Z"
 }
