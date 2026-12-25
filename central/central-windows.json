@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.40",
-    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.40/CentralParaWindows-0.1.40.exe",
-    "sha256":  "fdbcc8ab8aab62bd512d2833371f534734cefb0c9ff25fa88cd2b1a8b234fa5a",
-    "notas":  "Temperatura del cuarto en Inicio con la grafica de 24 horas, inverter por temperatura, Llegar fresco y avisos para abrir la ventana. La seccion Casa ya no depende de esta PC. Skin Pizarra y carpeta del celu en Inicio.",
-    "publicado":  "2026-12-24T23:05:00Z"
+    "version":  "0.1.41",
+    "url":  "https://github.com/Lopx1/lopx1-apps/releases/download/central-windows-v0.1.41/CentralParaWindows-0.1.41.exe",
+    "sha256":  "b229213fb7a1e52bd911d18bfe3dd761381be5e500351489aa805e8e8e94ed1f",
+    "notas":  "Temperatura: pasando el mouse por la grafica se ve la hora, la temperatura de adentro y de afuera, la humedad y lo que gastaba el aire. Zoom con botones o con la rueda, y horas mas claras.",
+    "publicado":  "2026-12-25T15:33:23Z"
 }
